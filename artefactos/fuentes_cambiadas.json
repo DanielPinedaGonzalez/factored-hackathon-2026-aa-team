@@ -76,6 +76,15 @@
   "huella_nueva": "404a0e65663b3404",
   "url": "https://blog.contactcenterpipeline.com/2025/09/how-to-avoid-repeatsrepeats/"
  },
+ "chargebackio": {
+  "articulos": [
+   "interno.criterios-tipo-de-disputa"
+  ],
+  "detectado": "2026-11-16T19:05:36+00:00",
+  "huella_anterior": "09ebf54dbf337600",
+  "huella_nueva": "ea4976462d0ac54d",
+  "url": "https://www.chargeback.io/blog/visa-chargeback-reason-codes"
+ },
  "chargebacks911": {
   "articulos": [],
   "detectado": "2026-10-19T16:02:52+00:00",
@@ -363,6 +372,15 @@
   "huella_anterior": "592a5b1708f06c8e",
   "huella_nueva": "5abe82382e4abe79",
   "url": "https://www.salesforceben.com/complete-guide-to-salesforce-entitlements-and-milestones-in-service-cloud/"
+ },
+ "sfc": {
+  "articulos": [
+   "publico.si-no-quedas-conforme"
+  ],
+  "detectado": "2026-11-16T19:05:36+00:00",
+  "huella_anterior": "736db01e223c8ebd",
+  "huella_nueva": "3df0421b838808a5",
+  "url": "https://www.superfinanciera.gov.co/preguntas-frecuentes/4/4-quejas-contra-entidades-vigiladas-competencia-de-la-sfc/"
  },
  "sierra_tau2": {
   "articulos": [],
