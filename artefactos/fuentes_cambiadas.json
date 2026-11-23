@@ -34,6 +34,13 @@
   "huella_nueva": "e5f07a6608c2e054",
   "url": "https://www.anthropic.com/engineering/effective-context-engineering-for-ai-agents"
  },
+ "bankofamerica": {
+  "articulos": [],
+  "detectado": "2026-11-23T20:44:34+00:00",
+  "huella_anterior": "5fc5271bd36f0d5c",
+  "huella_nueva": "fbae2841e5b18dee",
+  "url": "https://www.bankofamerica.com/help/how-to-dispute-a-charge/"
+ },
  "bankrate": {
   "articulos": [
    "interno.investigacion-de-un-reclamo",
@@ -186,6 +193,13 @@
   "huella_anterior": "1149629b36c71a9b",
   "huella_nueva": "f08ecb99e7f0537a",
   "url": "https://artificialintelligenceact.eu/high-level-summary/"
+ },
+ "fli_anexo3": {
+  "articulos": [],
+  "detectado": "2026-11-23T20:44:34+00:00",
+  "huella_anterior": "55288bc9bb141a6c",
+  "huella_nueva": "22f54c453fb52aa9",
+  "url": "https://artificialintelligenceact.eu/annex/3/"
  },
  "iapp_ar": {
   "articulos": [],
