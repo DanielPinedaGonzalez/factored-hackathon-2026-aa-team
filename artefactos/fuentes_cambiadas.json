@@ -49,6 +49,17 @@
   "huella_nueva": "c214df35da5d9871",
   "url": "https://www.bancolombia.com/centro-de-ayuda/preguntas-frecuentes/recomendaciones-de-seguridad-llamadas-sospechosas"
  },
+ "bancolombia_b": {
+  "articulos": [
+   "interno.robo-o-perdida-bloquear-primero",
+   "publico.bloqueo-y-desbloqueo",
+   "publico.robo-o-perdida-de-tarjeta"
+  ],
+  "detectado": "2026-12-15T05:56:41+00:00",
+  "huella_anterior": "fc9fb45834c3ed43",
+  "huella_nueva": "edb49abaf6383893",
+  "url": "https://www.facebook.com/Bancolombia/posts/llamar-a-la-l%C3%ADnea-para-bloquear-tu-tarjeta-no-es-necesario-desde-la-nueva-app-pe/10158148692758517/"
+ },
  "bankofamerica": {
   "articulos": [],
   "detectado": "2026-11-23T20:44:34+00:00",
@@ -216,6 +227,13 @@
   "huella_nueva": "22f54c453fb52aa9",
   "url": "https://artificialintelligenceact.eu/annex/3/"
  },
+ "genesys": {
+  "articulos": [],
+  "detectado": "2026-12-15T05:56:41+00:00",
+  "huella_anterior": "cb66f0d1d5a96ea7",
+  "huella_nueva": "4bc021b6e2f70d22",
+  "url": "https://help.genesys.com/pureconnect/developer/blog/Calculating%20Estimated%20Wait%20Time.html"
+ },
  "iapp_ar": {
   "articulos": [],
   "detectado": "2026-10-19T16:02:52+00:00",
@@ -245,6 +263,13 @@
   "huella_anterior": "5db12f150019c257",
   "huella_nueva": "781a23fdc726c722",
   "url": "https://developers.facebook.com/docs/whatsapp/flows/guides/implementingyourflowendpoint"
+ },
+ "nist2023": {
+  "articulos": [],
+  "detectado": "2026-12-15T05:56:41+00:00",
+  "huella_anterior": "646dc9e622fc7bee",
+  "huella_nueva": "3c695d36f5b7b4c2",
+  "url": "https://www.nist.gov/itl/ai-risk-management-framework"
  },
  "nist_playbook": {
   "articulos": [],
