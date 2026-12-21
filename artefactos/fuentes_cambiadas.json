@@ -77,6 +77,16 @@
   "huella_nueva": "21317e5dfa12f1c4",
   "url": "https://www.bankrate.com/credit-cards/advice/billing-error-dispute-denied/"
  },
+ "bcra_a": {
+  "articulos": [
+   "publico.plazos-por-pais",
+   "publico.si-no-quedas-conforme"
+  ],
+  "detectado": "2026-12-21T18:27:09+00:00",
+  "huella_anterior": "33401cfac87d8f77",
+  "huella_nueva": "12d738b2fa972b69",
+  "url": "https://www.bcra.gob.ar/archivos/Pdfs/texord/t-pusf.pdf"
+ },
  "bcra_b": {
   "articulos": [
    "publico.plazos-por-pais"
@@ -263,6 +273,13 @@
   "huella_anterior": "5db12f150019c257",
   "huella_nueva": "781a23fdc726c722",
   "url": "https://developers.facebook.com/docs/whatsapp/flows/guides/implementingyourflowendpoint"
+ },
+ "microsoft_stride": {
+  "articulos": [],
+  "detectado": "2026-12-21T18:27:09+00:00",
+  "huella_anterior": "29a1f86029d04f62",
+  "huella_nueva": "38271e0e006cf716",
+  "url": "https://learn.microsoft.com/en-us/azure/security/develop/threat-modeling-tool-threats"
  },
  "nist2023": {
   "articulos": [],
